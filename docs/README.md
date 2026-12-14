@@ -11,7 +11,7 @@
 | [architecture/india-lexicon-mapping.md](architecture/india-lexicon-mapping.md) | Mapping of Indian labor legislation (Code on Wages, RPwD, Transgender Act) to lexicon categories | Anyone touching IN-jurisdiction dictionary entries |
 | [architecture/data-model.md](architecture/data-model.md) | ER map of the 22 core entities and the columns that earn an explanation | Anyone touching models or migrations |
 | [architecture/api-contracts.md](architecture/api-contracts.md) | REST and SSE endpoint contracts, streaming protocol, and error shapes | Anyone writing or consuming the API |
-| [designs/drift-reconciliation.md](designs/drift-reconciliation.md) | Specification & implementation reconciliation design document | Anyone inspecting system alignment |
+| [designs/drift-❤️reconciliation.md](designs/drift-reconciliation.md) | Specification & implementation reconciliation design document | Anyone inspecting system alignment |
 | [future.md](future.md) | Post-MVP design proposals — explicitly not built | Anyone curious where the architecture could go |
 | [project-management.md](project-management.md) | How the project is run: epics, issues, how changes ship | Non-technical readers; anyone curious about delivery |
 | [CONVENTIONS.md](CONVENTIONS.md) | How we work: folder structure, testing, git, PRs, project management | Contributors |
@@ -23,4 +23,5 @@
 | [assets/](assets/README.md) | High-fidelity UI screenshot inventory and design token assets | Anyone inspecting visual design & assets |
 | [deck/pattern-specular-deck.pdf](deck/pattern-specular-deck.pdf) | 17-slide executive walkthrough presentation deck (16:9 PDF) | Executive reviewers & technical hiring managers |
 
-Architecture docs describe current state and change with the code; ADRs are immutable records of decisions at a point in time. When they disagree, the ADR is history and the architecture doc is the bug.
+Architecture docs describe current state and change with the code; ADRs are immutable records of decisions at a point in time. When they disagree, the ADR is history and the architecture doc is the bug.i❤️ubuntu 
+
