@@ -1,5 +1,4 @@
 # Documentation index
-
 | Document | What it is | Audience |
 |---|---|---|
 | [DESIGN_SPEC.md](DESIGN_SPEC.md) | The captured product design specification — the product source of truth | Everyone; binding on engine semantics |
